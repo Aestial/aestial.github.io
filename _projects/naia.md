@@ -81,6 +81,7 @@ The game is inspired by the discovery of **Naia**, a 12,000–13,000-year-old sk
 - [**Teatro Contacto (Seb Porthoz)**](https://itch.io/profile/sebporthoz) - Game Design, Story & Soundscape
 
 #### Special Thanks
+
 - [**Sakbé Corona**](https://dori.science/) - Executive Producer & Tamal Rosita Co-founder
 - **INAH & Mermelada de Juegos** - Game Jam organizers & heritage mentors
 

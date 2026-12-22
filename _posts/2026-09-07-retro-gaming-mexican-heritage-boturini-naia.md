@@ -10,7 +10,7 @@ thumbnail: assets/img/posts/2026-09-07-naia-boturini.gif
 
 > There is something genuinely magical about watching someone's eyes light up when they hold a Game Boy in a museum hall. In an era dominated by hyper-realistic graphics and infinite notifications, the 8-bit aesthetic cuts straight through the noise to pure, unfiltered wonder.
 
-Over the past two years, our journey developing games for the **Mini Game Work Jam (MGWJ)**—organized by the **Instituto Nacional de Antropología e Historia (INAH)** and **Mermelada de Juegos**—has been one of the most rewarding creative adventures of our lives. 
+Over the past two years, our journey developing games for the **Mini Game Work Jam (MGWJ)**—organized by the **Instituto Nacional de Antropología e Historia (INAH)** and **Mermelada de Juegos**—has been one of the most rewarding creative adventures of our lives.
 
 What started as an exploration of historical codices in 2025 with [**El Tesoro de Boturini**](https://tamalrosita.itch.io/el-tesoro-de-boturini) evolved in 2026 into a prehistoric underwater archaeological odyssey in [**NAIA**](https://tamalrosita.itch.io/naia). Along the way, it marked the official consolidation of team **Tamal Rosita**, joining forces with **CaffeineWorks (Ricardo Lázaro)** and **Teatro Contacto (Seb Porthoz)**, and culminated in taking our retro cartridges into some of Mexico's most sacred cultural institutions: the **Museo Nacional de Antropología**, the **Castillo de Chapultepec**, and the **Centro de Cultura Digital**.
 
@@ -22,9 +22,10 @@ Here is the story behind both games, the magic of retro nostalgia, and why 8-bit
 
 Why make games for a handheld console released in 1989?
 
-Nostalgia is a powerful emotional conduit. Modern video games are extraordinary technical achievements, but they often come with steep learning curves: dual analog sticks, dozens of button combinations, cinematic tutorials, and gigabytes of downloads. 
+Nostalgia is a powerful emotional conduit. Modern video games are extraordinary technical achievements, but they often come with steep learning curves: dual analog sticks, dozens of button combinations, cinematic tutorials, and gigabytes of downloads.
 
 A Game Boy game, by contrast, possesses **radical immediacy**:
+
 - **A 160×144 pixel canvas** where every sprite must convey personality with surgical precision.
 - **A 4-shade monochrome palette** that relies on high-contrast readability and imagination.
 - **A D-Pad, A, and B buttons**—an interface so universal that a 6-year-old child and a 70-year-old grandparent can understand it instantly.
@@ -34,7 +35,7 @@ When you fuse that nostalgic intimacy with real Mexican history and archaeology,
 
 ---
 
-## 2025: *El Tesoro de Boturini* – Restoring Codices Through Picross
+## 2025: _El Tesoro de Boturini_ – Restoring Codices Through Picross
 
 <div class="row justify-content-center mt-3 mb-3">
     <div class="col-sm-8 mt-3 mt-md-0">
@@ -49,10 +50,11 @@ The 2025 Mini Game Work Jam arrived with a compelling challenge: **Conservación
 
 Inspired by the historic [Boturini Codex (Tira de la Peregrinación)](https://www.bnah.inah.gob.mx/)—an ancient pictorial manuscript tracing the Mexica people's migration from Aztlán to the Valley of Mexico—we wanted to design a game that respected the painstaking, delicate discipline of document conservation.
 
-In *El Tesoro de Boturini*, players step into the shoes of **Dani**, a game jammer at the BNAH who gets recruited into an unexpected mission: helping recover and restore lost historical folios. Joined by the fan-favorite **Agente00Cheemte**, Dani navigates the library's archives, solving nonogram (Picross) logic puzzles. 
+In _El Tesoro de Boturini_, players step into the shoes of **Dani**, a game jammer at the BNAH who gets recruited into an unexpected mission: helping recover and restore lost historical folios. Joined by the fan-favorite **Agente00Cheemte**, Dani navigates the library's archives, solving nonogram (Picross) logic puzzles.
 
 ### Why Nonograms?
-Nonograms mirror the patient logic of paper restoration: you begin with a blank grid and numerical clues, carefully deducting what belongs and what doesn't, gradually unveiling an intact historical image. 
+
+Nonograms mirror the patient logic of paper restoration: you begin with a blank grid and numerical clues, carefully deducting what belongs and what doesn't, gradually unveiling an intact historical image.
 
 <div>
     <style>
@@ -85,7 +87,7 @@ Built from the ground up using **GB Studio**, Aseprite, and Tiled, the game was 
 
 ---
 
-## 2026: *NAIA* – Subaquatic Archaeology in the Late Pleistocene
+## 2026: _NAIA_ – Subaquatic Archaeology in the Late Pleistocene
 
 <div class="row justify-content-center mt-3 mb-3">
     <div class="col-sm-8 mt-3 mt-md-0">
@@ -100,7 +102,7 @@ One year later, the Mini Game Work Jam 2026 presented an even deeper theme: **Co
 
 We immediately looked to one of the most astonishing scientific discoveries in modern Mexican archaeology: **Naia**, the nearly complete skeleton of a young woman dating back 12,000 to 13,000 years into the Late Pleistocene. Her remains were discovered deep inside **Hoyo Negro**, a submerged chamber in the Sac Actun cenote cave system in Quintana Roo, alongside prehistoric megafauna like saber-toothed cats, gomphotheres, and giant ground sloths.
 
-*NAIA* puts players right into that ancient landscape before the ice age ended and the caves became flooded. It reimagines the prehistoric Yucatán Peninsula as an expansive 8-bit top-down RPG adventure:
+_NAIA_ puts players right into that ancient landscape before the ice age ended and the caves became flooded. It reimagines the prehistoric Yucatán Peninsula as an expansive 8-bit top-down RPG adventure:
 
 <div class="row justify-content-center mt-3 mb-3">
     <div class="col-sm-8 mt-3 mt-md-0">
@@ -112,7 +114,9 @@ We immediately looked to one of the most astonishing scientific discoveries in m
 </div>
 
 ### Technical Evolution
-For *NAIA*, we pushed GB Studio far beyond what we had done with *Boturini*:
+
+For _NAIA_, we pushed GB Studio far beyond what we had done with _Boturini_:
+
 - **Turn-Based Combat System**: Integrated a tactical turn-based battle plugin, allowing players to confront Pleistocene creatures and overcome prehistoric trials.
 - **Caves & Cenotes Exploration**: Custom tilemaps and labyrinthine caves created in Aseprite and Tiled, capturing the eerie mystique of the Yucatán karst system.
 - **Environmental Storytelling**: Weaving INAH's underwater archaeology guidelines into mechanics—teaching players how delicate underwater environments are and why submerged artifacts must be safeguarded.
@@ -121,17 +125,17 @@ For *NAIA*, we pushed GB Studio far beyond what we had done with *Boturini*:
     <iframe frameborder="0" src="https://itch.io/embed/4610605?border_width=2&amp;bg_color=071821&amp;fg_color=e0f8cf&amp;link_color=86c06c&amp;border_color=e0f8cf" width="554" height="169"><a href="https://tamalrosita.itch.io/naia">NAIA by Tamal Rosita</a></iframe>
 </div>
 
-Like its predecessor, *NAIA* is proudly open-source under the MIT license, with code and assets available on the [Tamal Rosita GitHub repository](https://github.com/Tamal-Rosita/MGWJ2026-NAIA).
+Like its predecessor, _NAIA_ is proudly open-source under the MIT license, with code and assets available on the [Tamal Rosita GitHub repository](https://github.com/Tamal-Rosita/MGWJ2026-NAIA).
 
 ---
 
 ## Consolidating Team Tamal Rosita
 
-One of the greatest milestones of this two-year cycle was the growth and consolidation of **Tamal Rosita**. 
+One of the greatest milestones of this two-year cycle was the growth and consolidation of **Tamal Rosita**.
 
 What began as an independent playground for experimental mechanics founded with my wife [Sakbé Corona](https://dori.science) found new wings through our collaboration with two powerhouse partners in the Mexican independent scene:
 
-- **CaffeineWorks (Ricardo Lázaro)**: Bringing razor-sharp visual direction, meticulous sprite work, and an innate sense of atmosphere that makes every screen in *NAIA* pop with life.
+- **CaffeineWorks (Ricardo Lázaro)**: Bringing razor-sharp visual direction, meticulous sprite work, and an innate sense of atmosphere that makes every screen in _NAIA_ pop with life.
 - **Teatro Contacto (Seb Porthoz)**: Infusing the projects with rich narrative design, theatrical pacing, immersive dialogue, and evocative chiptune compositions that honor authentic Game Boy hardware constraints.
 
 Uniting **Jaime Hernández (Aestial)** on systems programming and GB Studio architecture with Ricardo’s visual artistry and Seb’s narrative and acoustic worldbuilding created an effortless synergy. Tamal Rosita has grown into a versatile creative collective dedicated to proving that retro constraints can host deeply meaningful cultural experiences.
@@ -142,34 +146,39 @@ Uniting **Jaime Hernández (Aestial)** on systems programming and GB Studio arch
 
 Publishing on itch.io is fantastic, but taking these games out of the digital ether and setting them up in public spaces was where the true magic happened.
 
-We had the privilege of showcasing *El Tesoro de Boturini* and *NAIA* in three of Mexico City's most iconic venues:
+We had the privilege of showcasing _El Tesoro de Boturini_ and _NAIA_ in three of Mexico City's most iconic venues:
 
 ### 1. Museo Nacional de Antropología (MNA)
-Setting up a showcase station inside the **Museo Nacional de Antropología** was surreal. Visitors who were just standing inches away from real pre-Columbian codices and ancient artifacts walked over to our table, picked up a handheld Game Boy running our ROMs, and immediately started playing. 
 
-Children who might have felt fatigued after walking through expansive museum wings suddenly had their curiosities re-ignited. They wanted to know: *"Is the Boturini Codex real? Can I see it in the library next door?"* That is the bridge game jams can build.
+Setting up a showcase station inside the **Museo Nacional de Antropología** was surreal. Visitors who were just standing inches away from real pre-Columbian codices and ancient artifacts walked over to our table, picked up a handheld Game Boy running our ROMs, and immediately started playing.
+
+Children who might have felt fatigued after walking through expansive museum wings suddenly had their curiosities re-ignited. They wanted to know: _"Is the Boturini Codex real? Can I see it in the library next door?"_ That is the bridge game jams can build.
 
 ### 2. Castillo de Chapultepec (Museo Nacional de Historia)
-High above the city, amidst the stone corridors and gardens of Chapultepec Castle, we set up interactive stations for museum-goers of all walks of life. 
+
+High above the city, amidst the stone corridors and gardens of Chapultepec Castle, we set up interactive stations for museum-goers of all walks of life.
 
 Here, the nostalgia factor hit its emotional zenith:
-- **Parents and teenagers**: Parents would stop dead in their tracks upon spotting the DMG console, grab their teenagers by the shoulder, and say with a grin, *"Look! That was my console back in the 90s!"*
+
+- **Parents and teenagers**: Parents would stop dead in their tracks upon spotting the DMG console, grab their teenagers by the shoulder, and say with a grin, _"Look! That was my console back in the 90s!"_
 - **Passing the torch**: Watching a mother explain how the D-pad and B-button worked to her child—and then watching that child solve an archival restoration puzzle—was pure poetry. Nostalgia transformed into intergenerational connection.
 
 ### 3. Centro de Cultura Digital (CCD)
+
 Underneath the Estela de Luz, the **Centro de Cultura Digital** represents the beating heart of Mexico's digital art and game development scene. Showcasing alongside fellow game developers, artists, and researchers from **Mermelada de Juegos** and INAH created a passionate forum. We discussed technical pipeline tricks, GB Studio memory limits, and how government and cultural institutions can partner with indie developers to foster interactive preservation.
 
 ---
 
 ## Reflections & Looking Forward
 
-When you build for vintage hardware, you realize that limitations are not walls; they are guardrails that steer you toward pure design clarity. 
+When you build for vintage hardware, you realize that limitations are not walls; they are guardrails that steer you toward pure design clarity.
 
 You cannot hide behind motion blur, high-resolution textures, or lengthy cutscenes. If the core loop isn’t engaging, the game simply fails. But when you couple that mechanical purity with a genuine passion for cultural heritage, games become something rare: accessible, educational, and genuinely delightful.
 
 A massive thank you to **INAH**, **Mermelada de Juegos**, the **Biblioteca Nacional de Antropología e Historia**, our wonderful teammates **Ricardo Lázaro (CaffeineWorks)** and **Seb Porthoz (Teatro Contacto)**, and every single person who stopped by our tables to play, smile, and reminisce.
 
 ### Play the Games & Check Out the Code:
+
 - 🎮 **El Tesoro de Boturini (2025)**: [Play on itch.io](https://tamalrosita.itch.io/el-tesoro-de-boturini) | [GitHub Repository](https://github.com/Aestial/MGWJ-2025_El-Tesoro-de-Boturini)
 - 🦕 **NAIA (2026)**: [Play on itch.io](https://tamalrosita.itch.io/naia) | [GitHub Repository](https://github.com/Tamal-Rosita/MGWJ2026-NAIA)
 

@@ -2,7 +2,7 @@
   "meta": {
     "version": "0.2.5",
     "theme": "jsonresume-theme-paper",
-    "lastModified": "2026-11-03T19:15:00.305Z"
+    "lastModified": "2026-12-22T03:30:00.305Z"
   },
   "basics": {
     "name": "Jaime Hernandez-Vazquez",
@@ -37,27 +37,46 @@
       "institution": "Engineering Faculty, Universidad Nacional Autonoma de México (UNAM).",
       "location": "Mexico City, Mexico",
       "url": "https://www.unam.mx/",
-      "area": "Computer Graphics",
+      "area": "Computer Graphics and Game Development",
       "studyType": "Computer Engineering",
       "startDate": "2008-08-15",
       "endDate": "2013-06-01",
       "score": "8.91",
-      "courses": ["Computer Architecture, Design and Programming", "Computer Graphics with OpenGL and C++", "NLP and Neural Networks"]
+      "courses": [
+        "Game Development Diploma",
+        "Computer Architecture, Design and Programming",
+        "Computer Graphics with OpenGL and C++",
+        "NLP and Neural Networks"
+      ]
     }
   ],
   "work": [
+    {
+      "name": "Tamal Rosita Games",
+      "position": "Technical Lead, Co-founder",
+      "url": "https://tamalrosita.com/",
+      "startDate": "2024-01-31",
+      "summary": "Cofounded experimental game studio with talented peers including scientists, artists and engineers. Developing retro and modern games using Godot, Unity, GB Studio, and open source content creation tools such as Blender, Aseprite, Tiled, etc.",
+      "highlights": [
+        "Created two middle-size Game Boy videogames for INAH, Mexico using GB Studio. Showcased in several expos and INAH museums.",
+        "Implemented 3D visual novel experiments with Godot, exploring character animations using VRM models and Dialogic for dialogues.",
+        "Created multiple retro-like mini games using engines and code-only: including pixel art, low poly and code-only platforms such as Arduboy.",
+        "Joined multiple game jams in-person and online: created multiple prototypes and game demos."
+      ]
+    },
     {
       "name": "Jitsik LLC",
       "position": "Computer Engineer",
       "url": "https://jitsik.com",
       "startDate": "2023-02",
-      "summary": "Main software engineer in charge of design and develop a Mixed Reality Drivers' Education suite for Meta Quest devices. Implemented custom input device to create an immersive driving environment in any car. Academic research colaboration with UPenn XLab, published a couple of tech reports.",
+      "endDate": "2025-10",
+      "summary": "Main software engineer in charge of design and develop a Mixed Reality Drivers' Education suite for Meta Quest devices. Implemented custom input device to create an immersive driving environment in any car. Academic research colaboration with UPenn XLab, co-authored scientific articles and tech reports.",
       "highlights": [
-        "Impemented custom sensors as input devices. Refactored firmware in C++ for Arduino using PlatformIO.",
-        "Designed and implemented Companion app and custom hardware driver for sensor calibration using C# and Unity.",
-        "Created Mixed Reality protototype for driving simulation using Unity, C# and several plugins.",
+        "Created Mixed Reality protototype for driving simulation using Unity, C# and several third-party plugins including Meta SDK.",
+        "Implemented custom sensors as input devices. Refactored firmware in C++ for Arduino using PlatformIO.",
+        "Designed and implemented a companion app and custom hardware driver for sensor calibration using C# and Unity.",
         "Research and development for Driving Simulation and Autonomous Vehicles focusing on young people using XR and custom hardware.",
-        "Explored multiple Game Engine technologies for Drivers Education, Traffic Simulation and Urban Planning."
+        "Explored multiple Game Engine technologies for Drivers Education, Traffic Simulation, Autonomous Vehicles and Urban Planning."
       ]
     },
     {
@@ -75,7 +94,7 @@
     },
     {
       "name": "Innovación Digital Carso",
-      "position": "Sofware Developer",
+      "position": "Augmented Reality/Software Engineer",
       "url": "https://raeninfinitum.com/",
       "startDate": "2018-06",
       "endDate": "2019-10",
@@ -90,7 +109,7 @@
     },
     {
       "name": "Edvolution",
-      "position": "Junior Front-end Engineer",
+      "position": "Front-end/Software Engineer",
       "url": "http://edvolution.io",
       "startDate": "2021-04",
       "endDate": "2021-08",
