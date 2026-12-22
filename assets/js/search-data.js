@@ -269,7 +269,7 @@ ninja.data = [{
         title: 'Custom_social',
         section: 'Socials',
         handler: () => {
-          window.open("https://aestial.itch.io/", "_blank");
+          window.open("https://tamalrosita.itch.io/", "_blank");
         },
       },{
       id: 'light-theme',
