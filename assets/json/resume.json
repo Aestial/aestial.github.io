@@ -166,6 +166,11 @@
     {
       "language": "German",
       "fluency": "B1 (ÖSD-ZD)",
+      "icon": "fa-solid fa-earth-europe"
+    },
+    {
+      "language": "Portuguese",
+      "fluency": "Intermediate",
       "icon": "fa-solid fa-earth-africa"
     },
     {
